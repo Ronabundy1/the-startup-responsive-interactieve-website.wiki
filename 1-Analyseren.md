@@ -1,4 +1,4 @@
-# Verslag: Analysefase voor de Homepage van Caelor bij Alpha Tango
+
 
 ## Inleiding
 
