@@ -38,6 +38,16 @@ Secundairy Colors:
 Feedback dat ik gekregen heb in de eerste meeting was om eerst te weten welke content (Fotos of videos) op de webpage komen te staan
 Verder vond hij het fijn dat ieder van ons ontwerp niet op elkaar lijkte
 
+### 4 Figma ontwerpen/ Interactie
+
+
+<img width="510" alt="Figma Ontwerp version 2 " src="https://github.com/Ronabundy1/the-startup-responsive-interactieve-website/assets/118179932/009ef900-6821-4c02-985f-db46b49ec529">
+
+
+<img width="687" alt="full site " src="https://github.com/Ronabundy1/the-startup-responsive-interactieve-website/assets/118179932/dd28d86d-e9da-4650-b3fe-a788c30a43e9">
+
+
+
 ## Conclusie
 
 De ontwerpfase heeft geresulteerd in schetsen en concepten die de visie van Caelor laat zien. Deze schetsen dienen als basis om mijn ontwerp the realiseren verder pas ik homepage aan als dat nodig is, door mogelijke feedback van de opdrachtgever
