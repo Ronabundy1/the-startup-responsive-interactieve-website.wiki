@@ -1,1 +1,0 @@
-ontvangen feedback en verwerking
