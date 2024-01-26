@@ -46,7 +46,7 @@ Verder vond hij het fijn dat ieder van ons ontwerp niet op elkaar lijkte
 
 <img width="687" alt="full site " src="https://github.com/Ronabundy1/the-startup-responsive-interactieve-website/assets/118179932/dd28d86d-e9da-4650-b3fe-a788c30a43e9">
 
-
+Later heb ik de background-img veranderd naar een blauwe omdat meer opzichtelijk eruit ziet dat pink/red
 
 ## Conclusie
 
