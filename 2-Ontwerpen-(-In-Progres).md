@@ -48,6 +48,7 @@ Verder vond hij het fijn dat ieder van ons ontwerp niet op elkaar lijkte
 
 Later heb ik de background-img veranderd naar een blauwe omdat meer opzichtelijk eruit ziet dat pink/red
 
+
 ## Conclusie
 
 De ontwerpfase heeft geresulteerd in schetsen en concepten die de visie van Caelor laat zien. Deze schetsen dienen als basis om mijn ontwerp the realiseren verder pas ik homepage aan als dat nodig is, door mogelijke feedback van de opdrachtgever
